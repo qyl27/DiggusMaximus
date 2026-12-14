@@ -11,9 +11,7 @@ import net.neoforged.neoforge.data.event.GatherDataEvent;
 public class DiggusMaximusData {
     @SubscribeEvent
     public static void onInitializeDataGenerator(GatherDataEvent.Client event) {
-        var generator = event.getGenerator();
-        var output = generator.getPackOutput();
-        generator.addProvider(true, new ZhCnProvider(output));
-        generator.addProvider(true, new EnUsProvider(output));
+        event.addProvider(ZhCnProvider::new);
+        event.addProvider(EnUsProvider::new);
     }
 }

@@ -8,7 +8,7 @@ import static net.kyrptonaught.diggusmaximus.neoforge.data.lang.LangProviderHelp
 
 public class EnUsProvider extends LanguageProvider {
     public EnUsProvider(PackOutput output) {
-        super(output, ModConstants.MOD_ID, "en_us");
+        super(output.withModId(ModConstants.MOD_ID), "en_us");
     }
 
     @Override

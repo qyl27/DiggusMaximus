@@ -203,3 +203,4 @@ gradle-app.setting
 **/.gradle/
 **/run/
 **/logs/
+**/.cache/

@@ -8,7 +8,7 @@ import static net.kyrptonaught.diggusmaximus.neoforge.data.lang.LangProviderHelp
 
 public class ZhCnProvider extends LanguageProvider {
     public ZhCnProvider(PackOutput output) {
-        super(output, ModConstants.MOD_ID, "zh_cn");
+        super(output.withModId(ModConstants.MOD_ID), "zh_cn");
     }
 
     @Override
